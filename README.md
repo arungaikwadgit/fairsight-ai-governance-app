@@ -1,19 +1,17 @@
-# 🎈 Blank app template
+# Fair Sight AI Governance (Excel-driven)
 
-A simple Streamlit app template for you to modify!
+Menu: Login, Home, CXO Dashboard, Add Project, Settings (CAIO-only), Help  
+Footer: © Arun Gaikwad, Software Engg Manager
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Quick start
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+Logins:
+- CAIO: `caios` / `admin123`
+- Reviewer: `governance1` / `review123`
 
-### How to run it on your own machine
+AI Key: CAIO → Settings → set OpenAPI Key (optional).
 
-1. Install the requirements
-
-   ```
-   $ pip install -r requirements.txt
-   ```
-
-2. Run the app
-
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+`governance_config.json` is included.
